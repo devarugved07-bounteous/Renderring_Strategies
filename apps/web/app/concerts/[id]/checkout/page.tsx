@@ -1,3 +1,4 @@
+"use client";
 /*
 Assignment (Problem): This page must be a Client Component. Make the necessary changes
 */
